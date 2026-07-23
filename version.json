@@ -1,6 +1,8 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "fullInstallZip": "https://github.com/RDekuh/REINO-DEKUH-BASE/releases/download/BASE/reino-dekuh.zip",
   "updateZip": "",
-  "deleteFiles": []
+"deleteFiles": [
+    "mods/freecam-forge-1.2.1+1.20.jar"
+  ]
 }
