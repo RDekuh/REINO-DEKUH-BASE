@@ -1,13 +1,13 @@
 {
-    "version":  "3.1.3",
-    "manifiesto":  "https://github.com/RDekuh/REINO-DEKUH-BASE/releases/download/v3.1.3/manifiesto.json",
+    "version":  "3.1.4",
+    "manifiesto":  "https://github.com/RDekuh/REINO-DEKUH-BASE/releases/download/v3.1.4/manifiesto.json",
     "playMinimo":  "2.0.0",
+    "playDescarga":  "https://github.com/RDekuh/REINO-DEKUH-BASE/releases/download/launcher/REINO-DEKUH.zip",
     "fullInstallZip":  "https://github.com/RDekuh/REINO-DEKUH-BASE/releases/download/BASE/reino-dekuh.zip",
     "updateZip":  "",
     "deleteFiles":  [
 
                     ],
-    "playDescarga":  "https://github.com/RDekuh/REINO-DEKUH-BASE/releases/download/launcher/REINO-DEKUH.zip",
     "play":  {
                  "version":  "2.4.0",
                  "url":  "https://github.com/RDekuh/REINO-DEKUH-BASE/releases/download/play-v2.4.0/Play.exe",
