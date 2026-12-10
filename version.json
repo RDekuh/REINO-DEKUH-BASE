@@ -3,16 +3,16 @@
     "manifiesto":  "https://github.com/RDekuh/REINO-DEKUH-BASE/releases/download/v3.1.7/manifiesto.json",
     "playMinimo":  "2.0.0",
     "skMinimo":  "4.0.59",
-    "playDescarga":  "https://github.com/RDekuh/REINO-DEKUH-BASE/releases/download/launcher/REINO-DEKUH.zip",
     "fullInstallZip":  "https://github.com/RDekuh/REINO-DEKUH-BASE/releases/download/BASE/reino-dekuh.zip",
     "updateZip":  "",
     "deleteFiles":  [
 
                     ],
+    "playDescarga":  "https://github.com/RDekuh/REINO-DEKUH-BASE/releases/download/launcher/REINO-DEKUH.zip",
     "play":  {
-                 "version":  "2.4.0",
-                 "url":  "https://github.com/RDekuh/REINO-DEKUH-BASE/releases/download/play-v2.4.0/Play.exe",
-                 "sha256":  "67a7fc3171cef7cd852d4a05c79a6238e3c716e32f966eccdca99b57f6602148",
-                 "tamano":  72101722
+                 "version":  "2.5.0",
+                 "url":  "https://github.com/RDekuh/REINO-DEKUH-BASE/releases/download/play-v2.5.0/Play.exe",
+                 "sha256":  "b194cce6d91b87772b9f7a28fdbc7e13920bc42f7b3061e350af7973e9bff7b8",
+                 "tamano":  72102544
              }
 }
